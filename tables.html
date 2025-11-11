@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+</head>
+<body>
+    <h3>Basic table</h3>
+    <table border="1" cellspacing="0px" cellpadding="10px"> <!--add or remove space between cells-->
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>E-mail</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>sravani</td>
+            <td>22</td>
+            <td>sravani@gmail.com</td>
+            <td>tirupati</td>
+        </tr>
+        <tr>
+            <td>sachin</td>
+            <td>21</td>
+            <td>sachin@gmail.com</td>
+            <td>banglore</td>
+        </tr>   
+        <tr>
+            <td>Bob</td>
+            <td>22</td>
+            <td>bob@gmail.com</td>
+            <td>kadapa</td>
+        </tr> 
+    </table>
+    <br>
+    <br>
+    <h3>using attributes to style the table</h3>
+    <table border="1px" cellspacing="0px" cellpadding="12px">
+        <tr align="left" bgColor="#999">
+            <th>Person</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <th align="left" bgColor="#ccc">Chris</th>
+            <td align="right">38</td>
+        </tr>
+        <tr>
+            <th align="left" bgColor="#ccc">sravani</th>
+            <td align="right">22</td>
+        </tr>    
+        <tr>
+            <th align="left" bgColor="#ccc">denis</h>
+            <td align="right">34</td>
+        </tr>
+        <tr>
+            <th align="left" bgColor="#ccc">sujan</th>
+            <td align="right">40</td>
+        </tr>
+    </table>
+    <br>
+    <br>
+    <h3>table with merged cells</h3>
+    <table border="2" cellspacing="0px" cellpadding="10px">
+        <caption>a table with merged tags</caption>
+        <tr>
+            <th rowspan="2"></th>
+            <th colspan="2">average</th>
+            <!--<th>average</th>-->
+            <th rowspan="2">red eyes</th>
+        </tr>
+        <tr>
+            <!--<th></th>-->
+            <th>height</th>
+            <th>weight</th>
+            <!--<td>red eyes</td>-->
+        </tr>
+        <tr>
+            <th>males</th>
+            <td>1.9</td>
+            <td>0.003</td>
+            <td>40%</td>
+        </tr>
+        <tr>
+            <th>females</th>
+            <td>1.7</td>
+            <td>0.002</td>
+            <td>43%</td>
+        </tr>
+    </table>
+    <br>
+    <br>
+    <h3>using table containers like head body and foot</h3>
+    <table border="2" cellspacing="0px" cellpadding="10px">
+        <thead bgColor="skyblue">
+        <tr>
+            <th>Header1</th>
+            <th>Header2</th>
+            <th>Header3</th>
+            <th>Header4</th>
+        </tr>
+        </thead>
+        <tbody bgColor="pink" align="center">
+        <tr>
+            <td>data1</td>
+            <td>data2</td>
+            <td>data3</td>
+            <td>data4</td>
+        </tr>
+        <tr>
+            <td>data1</td>
+            <td>data2</td>
+            <td>data3</td>
+            <td>data4</td>
+        </tr>
+        <tr>
+            <td>data1</td>
+            <td>data2</td>
+            <td>data3</td>
+            <td>data4</td>
+        </tr>
+        </tbody>
+        <tfoot align="center" bgColor="yellow">
+            <tr>
+                <td colspan="4">@copyright1.2.1</td>
+            </tr>    
+        </tfoot>
+    </table>
+    <br>
+    <br>
+    <h3>using tag to differentiate the colors for each column</h3>
+    <table border="2" cellspacing="0px" cellpadding="10px">
+        <colgroup>
+            <col span="1" bgcolor="aqua">
+            <col span="1" bgcolor="pink">
+            <col span="1" bgcolor="yellow">
+            <col span="1" bgcolor="orange">
+        </colgroup>
+        <thead>
+        <tr>
+            <th>Header1</th>
+            <th>Header2</th>
+            <th>Header3</th>
+            <th>Header4</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>data1</td>
+            <td>data2</td>
+            <td>data3</td>
+            <td>data4</td>
+        </tr>
+        <tr>
+            <td>data1</td>
+            <td>data2</td>
+            <td>data3</td>
+            <td>data4</td>
+        </tr>
+        <tr>
+            <td>data1</td>
+            <td>data2</td>
+            <td>data3</td>
+            <td>data4</td>
+        </tr>
+        </tbody>
+    </table>   
+    <br>
+    <br>
+    <h3>creating nested table</h3> 
+    <table border="2" cellspacing="0px" cellpadding="10px">
+        <tr>
+            <td>data1</td>
+            <td>data2</td>
+        </tr>
+        <tr>
+            <td>data1</td>
+            <td>
+                <table border="2" cellspacing="0px" cellpadding="10px">
+                    <tr>
+                        <td>data1</td>
+                        <td>data2</td>
+                    
+                    </tr>
+                    <tr>
+                        <td>data1</td>
+                        <td>data2</td>
+                       
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

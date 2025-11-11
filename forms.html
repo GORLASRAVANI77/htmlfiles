@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1><u>Registration Form</u></h1>
+    <form action="" method="get" autocomplete="off">
+        <label for="fname">username :</label>
+        <input type="text" id="fname"placeholder="enter usernname" name="fname">
+        <br>
+        <br>
+        <label for="">Lastname :</label>
+        <input type="text" placeholder="enter lastname" name="lname">
+        <br><br>
+
+        <label for="">Email :</label>
+        <input type="email" placeholder="enter email"name="email">
+        <br><br>
+
+        <label for="">phonenumber :</label>
+        <input type="tel" placeholder="enter phone number" name="telphone">
+        <br><br>
+
+        <label for="">DOB :</label>
+        <input type="date">
+        <input type="datetime-local">
+        <br><br>
+        <label for="">Age :</label>
+        <input type="number" placeholder="enter age">
+        <br><br>
+        <label for="">Password :</label>
+        <input type="password" placeholder="enter password" name="password">
+        <br><br>
+        <label for=""> Confirm Password :</label>
+        <input type="password" placeholder="confirm password" name="confirmpassword">
+        <br><br>
+        <label for="">Address</label>
+        <textarea name="" id="" cols="20" rows="10"></textarea>
+        <br><br>
+        <label for="">Gender</label>
+        <input type="radio" name="sex" value="male"><span>male</span>
+        <input type="radio" name="sex" value="female"><span>female</span>
+        <input type="radio" name="sex" value="others"><span>others</span>
+        <br><br>
+        <label for="">Languages</label>
+        <input type="checkbox" name="lang" value="tel"><span>Telugu</span>
+        <input type="checkbox" name="lang" value="tam"><span>Tamil</span>
+        <input type="checkbox" name="lang" value="eng"><span>English</span>
+        <input type="checkbox" name="lang" value="hin"><span>Hindi</span>
+        <input type="checkbox" name="lang" value="kan"><span>Kanada</span>
+        <br><br>
+        <label for="">Upload cv :</label>
+        <input type="file">
+        <br><br>
+        <label for="">Country :</label>
+        <select name="Country" id=""> <!--to select multiple countries -->
+            <option value="india">India</option>
+            <option value="USA">USA</option>
+            <option value="america">America</option>
+            <option value="russia">Russia</option>
+            <option value="Japan">Japan</option>
+        </select>
+        <br><br>
+        <!--to select mutiple countries <select name= country id="" mutiple-->
+        <label for="">programming languages :</label>
+        <input type="text" placeholder="select language" list="language">
+        <datalist id="language">
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="js">js</option>
+            <option value="Reactjs">Reactjs</option>
+            <option value="python">python</option>
+
+        </datalist>
+        <br><br>
+        <input type="submit">
+        <input type="reset">
+
+    </form>
+    
+</body>
+</html>
